@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F5F8FF"/>
+      <stop offset="100%" stop-color="#E8F0FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3975F6"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3975F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3975F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="960" cy="180" r="260" fill="url(#orb1)"/>
+  <circle cx="220" cy="520" r="240" fill="url(#orb2)"/>
+  <rect x="92" y="110" width="84" height="84" rx="24" fill="url(#accent)"/>
+  <path d="M148 139C144 135 139 132 133 132C121 132 112 141 112 152C112 163 121 172 133 172C139 172 144 169 148 165" stroke="white" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="152" cy="138" r="5" fill="#E8F0FF"/>
+  <circle cx="152" cy="166" r="5" fill="#E8F0FF"/>
+  <text x="92" y="275" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="68" font-weight="800" fill="#182238">2027 Clash机场推荐</text>
+  <text x="92" y="348" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="600" fill="#3975F6">Clash机场选择指南 · 榜单 / 评测 / 客户端教程</text>
+  <text x="92" y="420" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" fill="#788398">让每一次 Clash 机场选择，都有清晰依据。</text>
+  <rect x="92" y="476" width="330" height="58" rx="29" fill="#3975F6"/>
+  <text x="257" y="514" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="white">2027clashjichang.blog</text>
+</svg>

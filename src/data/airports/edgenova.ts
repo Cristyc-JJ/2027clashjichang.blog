@@ -1,0 +1,87 @@
+import type { AirportRecord } from './types';
+
+export const edgenova: AirportRecord = {
+  id: 'edgenova',
+  name: '边缘节点',
+  englishName: 'EdgeNova',
+  monogram: 'EN',
+  accentColor: '#3975F6',
+  logo: '/images/brands/edge-nova.webp',
+  logoIsPlaceholder: false,
+  isFeatured: true,
+  slug: '/airports/edgenova',
+  promoCode: 'xk808',
+  protocols: 'V2Ray / Trojan / Shadowsocks',
+  devices: '不限设备数（Win / Mac / iOS / Android）',
+  aiSupport: '支持解锁 ChatGPT 等主流 AI（建议避开香港节点）；Claude/Gemini 建议实测确认',
+  badgeText: '全站主推 #01 · 低至 ¥5.9/月',
+  introduction:
+    '边缘节点（EdgeNova）定位高端全线 IPLC 专线架构，参考资料标注覆盖 200+ 全球节点、全节点 1x 流量倍率且不限同时在线设备数。主打低门槛「限时体验月付 ¥15/月」与高吸引力的「年付用券最低约 ¥5.9/月（45GB/月）」，兼顾日常稳定连接、主流 AI 工具及流媒体场景。',
+  officialUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  registrationUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  plans: [
+    {
+      name: '年付优惠套餐（用券最低价）',
+      priceDisplay: '¥5.9 / 月起（年付用券折算）',
+      trafficDisplay: '每月 45GB',
+      billingCycle: '年付（参考码 xk808）',
+      note: '主打吸引眼球的最低入门价：5.9 元/月为年付套餐叠加优惠券后的折算宣传单价，并非单月实际扣费价格。优惠券适用规则与实付总额请以注册结算页为准。',
+    },
+    {
+      name: '限时体验月付',
+      priceDisplay: '¥15 / 月',
+      trafficDisplay: '以官网实时档位为准',
+      billingCycle: '月付',
+      note: '低门槛单月体验档位，适合首次跑通 Clash Verge Rev / FlClash / 小火箭订阅导入流程，验证本地网络环境后再考虑长期年付。',
+    },
+    {
+      name: '常规月付主力档',
+      priceDisplay: '¥22 / 月起（用券折后约 ¥17.6）',
+      trafficDisplay: '120GB / 月',
+      billingCycle: '月付（参考码 xk808）',
+      note: '适合日常视频、多设备办公与 AI 工具高频使用人群，另参考站内公开资料存在不限时流量包可选（以官方实时上架为准）。',
+    },
+  ],
+  traffic: '45GB–120GB / 月（含年付用券 ¥5.9/月 45G 与不限时包）',
+  price: '年付用券 ¥5.9/月(45G) · 限时体验月付 ¥15/月',
+  routeType: '全线 IPLC 专线 · 1x 倍率 · 不限设备数',
+  supportedClients: [
+    'Clash Verge Rev',
+    'Mihomo Party',
+    'FlClash',
+    'ClashX Meta',
+    'Stash',
+    'Shadowrocket',
+    'v2rayN',
+    'v2rayNG',
+    'Clash Meta for Android',
+    'OpenClash',
+  ],
+  advantages: [
+    '入门吸引力强：年付优惠用券折算低至 ¥5.9/月（45GB/月），同时保留「限时体验月付 ¥15/月」供新手零压力试错。',
+    '全线 IPLC 专线架构，参考公开资料标注全节点 1x 流量倍率、不限同时在线设备数。',
+    '原生兼容 Clash Verge Rev、Shadowrocket（小火箭）、FlClash、v2rayN、v2rayNG 等主流客户端。',
+  ],
+  limitations: [
+    '5.9 元/月为年付用券折算价，下单前需确认实际年付总金额与优惠券有效期。',
+    '节点数量（200+）、AI/流媒体解锁范围属于参考站公开资料，建议结合自身本地网络实测。',
+    '本页面包含商业合作推广链接（code=WWiIvxL9）。',
+  ],
+  scenarios: [
+    '预算敏感但追求专线体验、每月流量需求在 45GB 以内的轻量与日常 AI 工具用户。',
+    '首次配置 Clash 客户端、想先用「限时体验月付 ¥15/月」测试流程的新手用户。',
+    '拥有电脑、手机、平板等多台设备希望同时在线的家庭或办公用户。',
+  ],
+  purchaseNotes: [
+    '首次使用若想先验证网络兼容性，建议优先选择「限时体验月付 ¥15/月」；确定合适后再关注年付用券约 ¥5.9/月（45G）档位。',
+    '参考优惠码 xk808 是否适用于当前所选套餐，请以注册结算页实时提示为准。',
+    '本站不对任何套餐作未实测的绝对速度或 100% 稳定率保证，请理性按需选购。',
+  ],
+  sourceNote: '同步自站长自有站点资料（fanqiangjichang.cc / jichangssr.vip / jctj.cc）',
+  lastVerified: '2026-12-21',
+  recommendationLevel: 'S',
+  rankingReason:
+    '全站 S 级唯一主推品牌：兼备 ¥5.9/月(45G) 年付用券低价锚点与 ¥15/月 限时体验月付，资料最完整且全线兼容 Clash 生态。',
+  disclosure:
+    '商业合作披露：边缘节点（EdgeNova）为本站全站主推合作品牌，页内“前往官方注册”按钮包含联盟推广参数（code=WWiIvxL9）。商业展示顺序不代表客观跑分排名。',
+};
