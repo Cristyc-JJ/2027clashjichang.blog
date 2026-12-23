@@ -41,3 +41,25 @@ export const airportsByLevel = {
   A: airports.filter((a) => a.recommendationLevel === 'A'),
   B: airports.filter((a) => a.recommendationLevel === 'B'),
 };
+
+export function pickRegistrationUrl(
+  airport: Pick<AirportRecord, 'registrationUrl' | 'registrationUrls'>
+): string {
+  const urls = airport.registrationUrls;
+  if (urls && urls.length > 0) {
+    return urls[Math.floor(Math.random() * urls.length)];
+  }
+  return airport.registrationUrl;
+}
+
+export function applyRandomRegistrationUrl(
+  event: MouseEvent,
+  airport: Pick<AirportRecord, 'registrationUrl' | 'registrationUrls'>
+): void {
+  const urls = airport.registrationUrls;
+  if (!urls || urls.length === 0) return;
+  const target = event.currentTarget as HTMLAnchorElement | null;
+  if (target) {
+    target.href = pickRegistrationUrl(airport);
+  }
+}

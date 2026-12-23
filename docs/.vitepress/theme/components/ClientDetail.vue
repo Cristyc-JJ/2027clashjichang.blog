@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { clientById } from '@data/clients';
-import { featuredAirport } from '@data/airports';
+import { applyRandomRegistrationUrl, featuredAirport } from '@data/airports';
 import DisclosureBox from './DisclosureBox.vue';
 
 const props = defineProps<{ id: string }>();
@@ -106,6 +106,8 @@ const client = computed(() => clientById[props.id]);
               rel="nofollow sponsored noopener noreferrer"
               class="cj-btn cj-btn-primary cj-btn-sm"
               style="width:100%;"
+              @click="applyRandomRegistrationUrl($event, featuredAirport)"
+              @auxclick="applyRandomRegistrationUrl($event, featuredAirport)"
             >
               前往边缘节点官方注册 ↗
             </a>

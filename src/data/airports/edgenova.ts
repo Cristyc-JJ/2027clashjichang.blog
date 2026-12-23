@@ -17,8 +17,13 @@ export const edgenova: AirportRecord = {
   badgeText: '全站主推 #01 · 低至 ¥5.9/月',
   introduction:
     '边缘节点（EdgeNova）定位高端全线 IPLC 专线架构，参考资料标注覆盖 200+ 全球节点、全节点 1x 流量倍率且不限同时在线设备数。主打低门槛「限时体验月付 ¥15/月」与高吸引力的「年付用券最低约 ¥5.9/月（45GB/月）」，兼顾日常稳定连接、主流 AI 工具及流媒体场景。',
-  officialUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
-  registrationUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  officialUrl: 'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  registrationUrl: 'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  registrationUrls: [
+    'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  ],
   plans: [
     {
       name: '年付优惠套餐（用券最低价）',

@@ -26,6 +26,7 @@ export interface AirportRecord {
   introduction: string;
   officialUrl: string;
   registrationUrl: string;
+  registrationUrls?: string[];
   plans: AirportPlan[];
   traffic: string;
   price: string;

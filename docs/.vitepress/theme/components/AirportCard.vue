@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { AirportRecord } from '@data/airports';
+import { applyRandomRegistrationUrl, type AirportRecord } from '@data/airports';
 
 defineProps<{
   airport: AirportRecord;
@@ -89,6 +89,8 @@ defineProps<{
         target="_blank"
         rel="nofollow sponsored noopener noreferrer"
         class="cj-btn cj-btn-primary cj-btn-sm"
+        @click="applyRandomRegistrationUrl($event, airport)"
+        @auxclick="applyRandomRegistrationUrl($event, airport)"
       >
         前往官方注册 ↗
       </a>

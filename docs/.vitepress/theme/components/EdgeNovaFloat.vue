@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import { featuredAirport } from '@data/airports';
+import { applyRandomRegistrationUrl, featuredAirport } from '@data/airports';
 
 const dismissed = ref(false);
 </script>
@@ -59,6 +59,8 @@ const dismissed = ref(false);
       target="_blank"
       rel="nofollow sponsored noopener noreferrer"
       class="en-rail-cta"
+      @click="applyRandomRegistrationUrl($event, featuredAirport)"
+      @auxclick="applyRandomRegistrationUrl($event, featuredAirport)"
     >
       前往官方注册 ↗
     </a>

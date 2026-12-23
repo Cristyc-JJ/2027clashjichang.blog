@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { airports, featuredAirport } from '@data/airports';
+import { airports, applyRandomRegistrationUrl, featuredAirport } from '@data/airports';
 import { clients } from '@data/clients';
 import { aiTools } from '@data/ai-tools';
 import { articles, articleCategories } from '@data/articles';
@@ -245,6 +245,8 @@ const whyCards = [
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 class="cj-btn cj-btn-primary"
+                @click="applyRandomRegistrationUrl($event, featuredAirport)"
+                @auxclick="applyRandomRegistrationUrl($event, featuredAirport)"
               >
                 前往边缘节点官方注册 ↗
               </a>

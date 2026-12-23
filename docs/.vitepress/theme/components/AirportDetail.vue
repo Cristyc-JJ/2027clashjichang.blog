@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { airportById } from '@data/airports';
+import { airportById, applyRandomRegistrationUrl } from '@data/airports';
 import DisclosureBox from './DisclosureBox.vue';
 
 const props = defineProps<{ id: string }>();
@@ -55,6 +55,8 @@ const airport = computed(() => airportById[props.id]);
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               class="cj-btn cj-btn-primary"
+              @click="applyRandomRegistrationUrl($event, airport)"
+              @auxclick="applyRandomRegistrationUrl($event, airport)"
             >
               前往官方注册入口 ↗
             </a>
